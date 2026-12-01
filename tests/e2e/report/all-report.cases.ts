@@ -93,20 +93,18 @@ export const reportCases: Case[] = [
 			if (q1 === "no" || q1 === "noInformation") {
 				return options.q3.flatMap((q3): Case[] =>
 					options.q4.flatMap((q4): Case[] =>
-						options.q5.map(
-							(q5): Case => ({
-								query: `${q0}-${q1}-${q3}-${q4}-${q5}`,
-								address,
-								hazardEntities,
-								answers: {
-									q0: answer(q0),
-									q1: answer(q1),
-									q3: answer(q3),
-									q4: answer(q4),
-									q5: answer(q5),
-								},
-							}),
-						),
+						options.q5.map((q5): Case => ({
+							query: `${q0}-${q1}-${q3}-${q4}-${q5}`,
+							address,
+							hazardEntities,
+							answers: {
+								q0: answer(q0),
+								q1: answer(q1),
+								q3: answer(q3),
+								q4: answer(q4),
+								q5: answer(q5),
+							},
+						})),
 					),
 				);
 			}
@@ -114,21 +112,19 @@ export const reportCases: Case[] = [
 			return options.q2.flatMap((q2): Case[] =>
 				options.q3.flatMap((q3): Case[] =>
 					options.q4.flatMap((q4): Case[] =>
-						options.q5.map(
-							(q5): Case => ({
-								query: `${q0}-${q1}-${q2}-${q3}-${q4}-${q5}`,
-								address,
-								hazardEntities,
-								answers: {
-									q0: answer(q0),
-									q1: answer(q1),
-									q2: answer(q2),
-									q3: answer(q3),
-									q4: answer(q4),
-									q5: answer(q5),
-								},
-							}),
-						),
+						options.q5.map((q5): Case => ({
+							query: `${q0}-${q1}-${q2}-${q3}-${q4}-${q5}`,
+							address,
+							hazardEntities,
+							answers: {
+								q0: answer(q0),
+								q1: answer(q1),
+								q2: answer(q2),
+								q3: answer(q3),
+								q4: answer(q4),
+								q5: answer(q5),
+							},
+						})),
 					),
 				),
 			);

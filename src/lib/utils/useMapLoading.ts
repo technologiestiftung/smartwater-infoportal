@@ -121,8 +121,7 @@ export function useMapLoading(map: OLMap | null) {
 		// Bind a layer (and react to its source changing)
 		const bindLayer = (layer: BaseLayer) => {
 			const getSource = (layer as any).getSource?.bind(layer) as
-				| (() => Source | null)
-				| undefined;
+				(() => Source | null) | undefined;
 			if (getSource) bindSource(getSource());
 
 			const onSrcChange = () => {

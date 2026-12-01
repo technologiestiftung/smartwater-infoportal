@@ -18,7 +18,7 @@ export default function About() {
 					{t.rich("about.content.paragraph2", {
 						strong: (chunks) => <strong>{chunks}</strong>,
 						ol: (chunks) => (
-							<ol className="ml-2 mt-1 list-inside list-decimal">{chunks}</ol>
+							<ol className="mt-1 ml-2 list-inside list-decimal">{chunks}</ol>
 						),
 						li: (chunks) => <li className="">{chunks}</li>,
 					})}
@@ -26,9 +26,7 @@ export default function About() {
 				<p className="">
 					{t.rich("about.content.paragraph4", {
 						link: (chunks) => (
-							<Link
-								href="https://gemeinsamdigital.berlin.de/de/smart-water/"
-							>
+							<Link href="https://gemeinsamdigital.berlin.de/de/smart-water/">
 								{chunks}
 							</Link>
 						),

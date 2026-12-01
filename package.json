@@ -8,10 +8,10 @@
 		"build": "npm run install-lib && next build",
 		"start": "npm run install-lib && next start",
 		"lint": "eslint --quiet",
+		"format": "prettier --write .",
 		"install-lib": "npm install github:technologiestiftung/berlin-ui-library",
 		"prepare": "husky",
 		"reset": "rm -rf node_modules .next package-lock.json && npm install && npm run dev",
-		"m:staging": "git fetch origin staging && git merge origin/staging",
 		"playwright-ui": "npx playwright test --ui"
 	},
 	"dependencies": {
