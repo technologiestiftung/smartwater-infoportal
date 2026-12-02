@@ -45,8 +45,8 @@ const Before: React.FC = () => {
 				return {
 					target: "_blank",
 					link: text.includes("risiko")
-						? "https://www.berlin.de/sen/uvk/umwelt/wasser-und-geologie/hochwasser/hochwasserrisikomanagementrichtlinie/#risikokarten"
-						: "https://www.berlin.de/sen/uvk/umwelt/wasser-und-geologie/starkregen-und-ueberflutungen/gefahren/",
+						? "https://www.berlin.de/sen/uvk/umwelt/wasser-und-geologie/hochwasser/karten-zu-flusshochwasser/"
+						: "https://www.berlin.de/sen/uvk/umwelt/wasser-und-geologie/hochwasser/karten-zu-starkregengefahren/",
 				};
 			}
 			return {
@@ -206,13 +206,13 @@ const Before: React.FC = () => {
 								<span>
 									{t.rich(`${listKey}.${key}`, {
 										link: (chunks) => (
-												<Link
-													href={getLink(key, chunks, listKey).link}
-													target={getLink(key, chunks, listKey).target}
-													rel="noopener noreferrer"
-												>
-													{chunks}
-												</Link>
+											<Link
+												href={getLink(key, chunks, listKey).link}
+												target={getLink(key, chunks, listKey).target}
+												rel="noopener noreferrer"
+											>
+												{chunks}
+											</Link>
 										),
 									})}
 								</span>

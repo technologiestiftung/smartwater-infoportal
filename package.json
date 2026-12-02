@@ -8,10 +8,10 @@
 		"build": "npm run install-lib && next build",
 		"start": "npm run install-lib && next start",
 		"lint": "eslint --quiet",
+		"format": "prettier --write .",
 		"install-lib": "npm install github:technologiestiftung/berlin-ui-library",
 		"prepare": "husky",
 		"reset": "rm -rf node_modules .next package-lock.json && npm install && npm run dev",
-		"m:staging": "git fetch origin staging && git merge origin/staging",
 		"playwright-ui": "npx playwright test --ui"
 	},
 	"dependencies": {
@@ -23,7 +23,6 @@
 		"@radix-ui/react-checkbox": "^1.3.7",
 		"@socialgouv/matomo-next": "^1.11.0",
 		"@sparticuz/chromium": "^153.0.0",
-		"@sparticuz/chromium-min": "^143.0.4",
 		"@tailwindcss/postcss": "^4.3.2",
 		"@turf/turf": "^7.3.4",
 		"berlin-ui-library": "github:technologiestiftung/berlin-ui-library",

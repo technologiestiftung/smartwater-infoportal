@@ -3,7 +3,12 @@
 import { useEffect, useState } from "react";
 import useStore from "@/store/defaultStore";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faArrowUp, faArrowDown, faChevronDown, faChevronUp } from "@fortawesome/free-solid-svg-icons";
+import {
+	faArrowUp,
+	faArrowDown,
+	faChevronDown,
+	faChevronUp,
+} from "@fortawesome/free-solid-svg-icons";
 import { useMapStore } from "@/lib/store/mapStore";
 import legende from "./legende.json";
 import useMobile from "@/lib/utils/useMobile";

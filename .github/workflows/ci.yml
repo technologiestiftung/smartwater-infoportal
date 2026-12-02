@@ -1,0 +1,36 @@
+name: CI
+on:
+  pull_request:
+    branches: [staging, main]
+  push:
+    branches: [staging]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    env:
+      GEOSERVER_BASE_URL: ${{ secrets.GEOSERVER_BASE_URL }}
+      GEOSERVER_WORKSPACE: ${{ secrets.GEOSERVER_WORKSPACE }}
+      GEOSERVER_BUILDING_LAYER: ${{ secrets.GEOSERVER_BUILDING_LAYER }}
+      MAPTILER_API_KEY: ${{ secrets.MAPTILER_API_KEY }}
+      NEXT_PUBLIC_MATOMO_URL: ${{ secrets.NEXT_PUBLIC_MATOMO_URL }}
+      NEXT_PUBLIC_MATOMO_SITE_ID: ${{ secrets.NEXT_PUBLIC_MATOMO_SITE_ID }}
+      NOMINATIM_USER_AGENT: ${{ secrets.NOMINATIM_USER_AGENT }}
+
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: ".nvmrc"
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run format
+      - run: npm run build
