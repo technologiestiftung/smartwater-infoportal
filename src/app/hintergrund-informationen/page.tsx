@@ -539,7 +539,7 @@ export default function GeneralInformation() {
 										),
 										link5: (chunks) => (
 											<Link
-												href="https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/sonderveroeffentlichungen/2018/leitfaden-starkregen-auflage-3-dl.pdf?__blob=publicationFile&v=2"
+												href="https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/sonderveroeffentlichungen/2018/leitfaden-starkregen-auflage-4-dl.pdf?__blob=publicationFile&v=2"
 												target="_blank"
 												rel="noopener noreferrer"
 											>
