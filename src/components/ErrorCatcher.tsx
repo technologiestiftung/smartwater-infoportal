@@ -14,7 +14,7 @@ const ErrorCatcher: React.FC<ErrorCatcherProps> = ({ children, name }) => {
 				const stack = error instanceof Error ? error.stack : undefined;
 
 				return (
-					<div className="bg-red overflow-hidden whitespace-pre-wrap p-12 text-white">
+					<div className="bg-red overflow-hidden p-12 whitespace-pre-wrap text-white">
 						<h1>--- Error in Component ---</h1>
 						<p>
 							<strong>Component:</strong> {name}

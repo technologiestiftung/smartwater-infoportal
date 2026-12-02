@@ -73,7 +73,7 @@ const ZoomControl = () => {
 		<div className="flex flex-col gap-0">
 			<Button
 				variant="light"
-				className="border-1 w-[44px] p-0"
+				className="w-[44px] border-1 p-0"
 				title="Zoom in"
 				aria-label="Karte vergrößern"
 				onClick={handleZoomIn}
@@ -88,7 +88,7 @@ const ZoomControl = () => {
 			</Button>
 			<Button
 				variant="light"
-				className="border-1 -mt-[2px] w-[44px] p-0"
+				className="-mt-[2px] w-[44px] border-1 p-0"
 				title="Zoom out"
 				aria-label="Karte verkleinern"
 				onClick={handleZoomOut}
